@@ -1,0 +1,1 @@
+Welcome to the bujo wiki! The purpose of this wiki is to serve as the design documents for bujo.
