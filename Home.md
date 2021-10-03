@@ -1,1 +1,27 @@
-Welcome to the bujo wiki! The purpose of this wiki is to serve as the design documents for bujo.
+# Welcome to the bujo wiki!
+
+The purpose of this wiki is to serve as the design documents for bujo.
+
+**bujo** is a command line [bullet journal] application, written in Go using the [Cobra] library.
+
+## Motivation
+
+
+## Bullet Journal Basics
+Bullet journaling is a note-taking system that is built on the foundation of several simple but core concepts.
+- Rapid Logging
+- Bullets: Using different bullet types for different meanings (notes, tasks, events, etc).
+- Signifiers: Give extra meaning (priority, inspiration, question, follow-up, etc) to your bullets.
+- Collections: Group related content together.
+- Index: Easily find content.
+- Future Log: Gain a quick high-level overview of the next 6 months (or longer).
+- Monthly Log: Contains a calendar page and migrated notes from the previous month.
+- Daily Log: Contains your rapid logged notes/tasks/events/etc.
+- Migration: Make a concerted effort to regularly review your notes and perform follow-up actions, archive/cancel the stuff that is no longer necessary, and migrate the stuff that still needs to be done to a new time frame.
+
+## Commands
+
+
+<!-- links -->
+[bullet journal]: https://bulletjournal.com
+[Cobra]: https://github.com/spf13/cobra
