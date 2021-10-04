@@ -5,7 +5,7 @@ The purpose of this wiki is to serve as the design documents for bujo.
 **bujo** is a command line [bullet journal] application, written in Go using the [Cobra] library.
 
 ## Motivation
-
+[Bullet journaling][bullet journal] is a system for rapidly recording thoughts, knowledge, information, and creating simple, actionable plans. In many ways, the bullet journal system fits the tenets of the unix philosphy. Simple, single-purpose, modular, and extensible code and programs that work together. Because command-line tools are often built in a way that follows that Unix philosophy, it seemed a natural fit for bullet journaling.
 
 ## Bullet Journal Basics
 Bullet journaling is a note-taking system that is built on the foundation of several simple but core concepts.
@@ -20,6 +20,8 @@ Bullet journaling is a note-taking system that is built on the foundation of sev
 - Migration: Make a concerted effort to regularly review your notes and perform follow-up actions, archive/cancel the stuff that is no longer necessary, and migrate the stuff that still needs to be done to a new time frame.
 
 ## Commands
+
+## Architecture
 
 
 <!-- links -->
