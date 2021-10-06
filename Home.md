@@ -23,6 +23,15 @@ Bullet journaling is a note-taking system that is built on the foundation of sev
 
 ## Architecture
 
+- `bujo` writes everything to a plaintext file for easy exporting data preservation.
+  - Keeps things simple with no database.
+  - Allows for version control using Git.
+  - Allows for easy backup and syncing.
+
+## Ideas
+
+- Backend service that runs separately from the CLI. Would allow for multiple frontend apps (CLI, web app, desktop app, etc)
+
 
 <!-- links -->
 [bullet journal]: https://bulletjournal.com
