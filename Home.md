@@ -23,10 +23,22 @@ Bullet journaling is a note-taking system that is built on the foundation of sev
 
 ## Architecture
 
-- `bujo` writes everything to a plaintext file for easy exporting data preservation.
+- `bujo` writes everything to plaintext files for easy exporting data preservation.
   - Keeps things simple with no database.
   - Allows for version control using Git.
   - Allows for easy backup and syncing.
+- File Structure
+  ```
+   bujo
+   ├── 2021
+   │   ├── October
+   │   │   └── 10-01-2021.yaml
+   │   └── September
+   │       ├── 09-29-2021.yaml
+   │       └── 09-30-2021.yaml
+   └── Collections
+       └── birthday-planning.yaml
+  ```
 
 ## Ideas
 
