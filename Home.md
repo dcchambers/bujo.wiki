@@ -20,6 +20,10 @@ Bullet journaling is a note-taking system that is built on the foundation of sev
 - Migration: Make a concerted effort to regularly review your notes and perform follow-up actions, archive/cancel the stuff that is no longer necessary, and migrate the stuff that still needs to be done to a new time frame.
 
 ## Commands
+- `bujo`
+- `bujo note`
+- `bujo task`
+- `bujo event`
 
 ## Architecture
 
